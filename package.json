@@ -27,7 +27,7 @@
     "tsx": "^4.23.16",
     "jsonpath-plus": "^11.3.0",
     "playwright": "^1.65.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.6",
     "systeminformation": "^5.33.28",
     "typescript": "^7.0.2"
   },
