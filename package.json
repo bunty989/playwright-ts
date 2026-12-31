@@ -28,7 +28,7 @@
     "jsonpath-plus": "^11.3.1",
     "playwright": "^1.66.1",
     "rimraf": "^6.1.6",
-    "systeminformation": "^6.5.1",
+    "systeminformation": "^6.6.1",
     "typescript": "^7.1.2"
   },
   "dependencies": {
